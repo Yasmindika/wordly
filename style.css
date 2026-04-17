@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: beige;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+h1 {
+    text-align: center;
+    padding: 20px 0px;
+    font-size: 250%;
+    text-decoration: underline;
+    text-transform: uppercase;
+    background-color: navy;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.hero {
+    max-width: 1800px;
+    align-items: center;
+    background-color: navy;
+    color: whitesmoke;
+}
+
+p {
+    text-align: center;
+    line-height: 2;
+    font-size: 150%;
+}
+
+.hero p .text {
+    font-style: italic;
+    color: lightgreen;
+}
+
+.searchBar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#searchWord {
+    padding: 10px;
+    width: 450px;
+    font-size: 30px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: white;
+}
+
+#button {
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: navy;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+#button:hover {
+    background-color: rgb(55, 55, 243);
+    color: aliceblue;
+}
+
+#audio {
+    display: block;
+    margin: 20px auto;
+}
+
+#results {
+    margin: 30px auto;
+    width: 50%;
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: white;
+    text-align: center;
+    color: burlywood;
+}
+
+.label {
+    color: rgb(124, 205, 231);
+    font-weight: bold;
+}
+
+#word {
+    text-decoration: underline;
+    font-size: larger;
+    text-align: center;
+}
+
+.search {
+    background-color: beige;
+}
+
+.errorMessage {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 180%;
+    }
+
+    .hero p {
+        font-size: 120%;
+        padding: 0 10px;
+    }
+
+    .searchBar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #searchWord {
+        width: 80%;
+    }
+
+    #button {
+        width: 80%;
+        margin-left: 0;
+    }
+
+    #results {
+        width: 90%;
+    }
+}

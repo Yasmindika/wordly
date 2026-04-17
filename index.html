@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap"rel="stylesheet" /> 
+    <title>Dictionary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Wordly Dictionary</h1>
+ 
+    <section class="hero">
+        <p>Looking for the meanings of words?</p>
+        <p>You are at the right place!</p>
+        <p>Use our amazing <span class="text">Wordly Dictionary</span> and improve your vocabulary.</p>
+    </section>
+
+    <section class="search">
+        <form id="searchBar">
+            <div class="searchBar">
+                <input type="text" id="searchWord" placeholder="Write your word..." aria-label="Search for a word">
+            
+                <button type="submit" id="button">Submit</button>
+            </div>
+        </form>
+
+        <div id="results">
+            <h3 id="word"></h3>
+            <p><span class="label">Definition:</span> <span id="definition"></span></p>
+            <p><span class="label">Part of speech:</span> <span id="partOfSpeech"></span></p>
+            <p><span class="label">Pronunciation:</span> <span id="pronunciation"></span></p>
+            <p><span class="label">Examples:</span> <span id="examples"></span></p>
+            <p><span class="label">Synonyms:</span> <span id="synonyms"></span></p>
+            <p><span class="label">Antonyms:</span> <span id="antonyms"></span></p>
+            <audio id="audio" controls></audio>
+        </div>
+    </section>
+    <script src="index.js"></script> 
+</body>
+</html>
